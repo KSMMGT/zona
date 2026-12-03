@@ -1,0 +1,6 @@
+{
+  "name": "INTEGRASI MGT — Monitoring & Prospek KSM",
+  "description": "Aplikasi monitoring populasi, performa flok, Plan CI, Ampuan, Mapping, POAC, Panen RHPP, Prospek KSM, dan Plan Kerja Mingguan terintegrasi real-time dengan Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
